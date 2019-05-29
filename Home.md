@@ -6,3 +6,4 @@ By default the keyboard has the nordic alphabets, but these can be easily change
 WARNING: the library doesn't differentiate between devices and the behavior of the website is affected by the keyboard. Device detection is up to you.
 
 The library can be freely used and modified. No credit or licences required.
+
