@@ -1,4 +1,9 @@
 ### How to
+
+Before you can use the library you have to include it in the webpage:
+
+<script src="./VKB.js"><script>
+
 Simplest example:
   
 VKB.CreateKeyboard();
