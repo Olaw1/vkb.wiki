@@ -1,3 +1,5 @@
 ### How to
 
-`VKB.CreateKeyboard();\nVKB.AutoBind();`
+`VKB.CreateKeyboard(); 
+
+ VKB.AutoBind();`
