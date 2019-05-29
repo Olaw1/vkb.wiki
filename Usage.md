@@ -1,6 +1,4 @@
 ### How to
 Simplest example:
 
-`VKB.CreateKeyboard();`
-   
-`VKB.AutoBind();`
+`VKB.CreateKeyboard();   VKB.AutoBind();`
